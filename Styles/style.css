@@ -725,6 +725,10 @@ nav {
     line-height: 1.6;
 }
 
+.outcome .seo-guide-link {
+    font-style: italic;
+}
+
 /* ==========================================================
    Services — dark blue, three-column browser
    ========================================================== */
@@ -747,16 +751,6 @@ nav {
     font-size: clamp(2rem, 3.6vw, 2.75rem);
     letter-spacing: -0.03em;
     line-height: 1.1;
-}
-
-.services-side {
-    display: none;
-    color: rgba(255, 255, 255, 0.78);
-    font-size: 1rem;
-    line-height: 1.7;
-    text-align: right;
-    max-width: 520px;
-    justify-self: end;
 }
 
 .services-browser {
